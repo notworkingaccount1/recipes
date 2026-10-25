@@ -779,9 +779,12 @@
     {
       "id": "rmv3rbrfjcju",
       "title": "Сосиски з філе",
-      "status": "planned",
+      "status": "cooked",
       "category": "Основні страви",
-      "ratings": {},
+      "ratings": {
+        "sasha": 4,
+        "nazar": 4
+      },
       "ingredients": {
         "Куряче філе, г": 700,
         "Молоко, мл": 100,
@@ -946,9 +949,12 @@
     {
       "id": "rmvcnbpx880p",
       "title": "Свинина в гірчиці",
-      "status": "planned",
+      "status": "cooked",
       "category": "Основні страви",
-      "ratings": {},
+      "ratings": {
+        "sasha": 4,
+        "nazar": 3
+      },
       "ingredients": {
         "Свинина, г": 500,
         "Часник, зуб": 5,
