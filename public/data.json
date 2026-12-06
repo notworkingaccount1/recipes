@@ -201,9 +201,12 @@
     {
       "id": "zrazy-z-miasom",
       "title": "Зрази з м'ясом",
-      "status": "planned",
+      "status": "cooked",
       "category": "Основні страви",
-      "ratings": {},
+      "ratings": {
+        "sasha": 5,
+        "nazar": 5
+      },
       "ingredients": {
         "Картопля, г": 900,
         "Куряче філе, г": 400,
